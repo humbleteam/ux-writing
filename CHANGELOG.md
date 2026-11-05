@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.11.0] - 2026-11-05
+
+- Step 3c enumerated the 2b rules whose fix adds a fact rather than cutting one, and the destructive confirmation was not among the three it named, although step 2c names it as one of the two rules that turn on a product fact. The list is now four.
+- The confirmation was missing because of how its row and its rule divide the work. `Unnamed consequence` catches a confirmation that names nothing, which is the bare "Are you sure?" the skill is handed most, and that case was already covered twice over. The 2b rule asks for three facts - what gets removed, how much, whether it comes back - so a confirmation can name what happens and still be short one, and nothing was watching that line.
+- The deadlock it produced: handed `Delete "Q3 Roadmap"? This removes the project and all 14 tasks inside it.` as a confirmation, check 1 finds no row, check 2 fails on the missing reversibility, and 3c's two branches both reject it. There is nothing to cut, so the cutting branch does not fit, and the slot branch did not name the confirmation. That left guessing which way the delete goes, which self-check 8 forbids for reversibility exactly as it does for a count.
+- Reversibility is now a slot on the same footing as the count, `<Whether a delete can be undone>`, with its question on the `Needs:` line. `references/banned-patterns.md` already said so for the row path, handed "Are you sure?" alone; the rule path says it too, so the two paths reach one slot form from opposite directions.
+- Step 2c's count of two is named as the write-mode list rather than left to read as the same count disagreeing with itself. In write mode the request names the element, so what is missing is product data; in strip mode the string arrives alone, so the button's outcome and the empty state's two are missing as well. The confirmation is the one rule short a fact in both.
+- New edge-case row for the partially specified confirmation, and the count in `references/banned-patterns.md` moved with it, so SKILL.md and the reference file state one number.
+- Seen and not taken: 3c files a tooltip that restates its own label under "fixed by cutting", but the fix states what the control does, which a bare string does not carry either, so that classification may be the same defect one row along.
+
 ## [1.10.1] - 2026-10-27
 
 - 1.10.0 added the Preamble row and migrated the counts wherever they are stated, but it left one list behind: the README passage on a bare empty state still enumerated four shapes, "no adjective, no dash, no Title Case and no closer", and read them against all 14 rows.
