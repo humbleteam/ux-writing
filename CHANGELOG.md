@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.12.0] - 2026-11-10
+
+- Step 3c filed the tooltip that restates its own label under the rules "fixed by cutting", alongside the toast in the wrong tense, and said both need nothing from the user and ship finished. That is false for the tooltip, and the repo's own check-2 row is the counter-example: `"Save changes"` as the tooltip on a Save changes button passes all 14 rows, and the only fact it carries is the label.
+- Cutting the forbidden part of that line empties the tooltip instead of shortening it. The 2b rule offers two legal outputs, what the control does and why it is disabled, and the failing string carries neither, so the fix has to add a fact the input does not have. The list of 2b rules satisfied by adding a fact is five now, not four, and the tooltip's slot is `<What the control does>` with its question on the `Needs:` line.
+- The toast stays on the cutting side and the entry now says why, because the two were paired and only one moved: "Your project will be deleted." sent after the delete ran already carries every fact it needs, and only its tense and framing change.
+- The tooltip's second legal answer is named, and it is not a rewrite. Where the label already says everything the control does, a tooltip repeating it has no job and the finding is that the screen does not need one - a statement about the screen, not copy this skill writes. Which of the two applies turns on something the string cannot show, so the move is the placeholder rule's: say what the rule turns on and ask, naming both outcomes. Inventing a behaviour to fill the slot and recommending the tooltip be dropped on the assumption the label covers it are both ruled out.
+- Step 2c's count of two is left alone and the reason is written down, so the two counts stay legible against each other. In write mode the request is for the tooltip on a named control and describes what that control does, so the fact arrives with the request; in strip mode the string comes alone and the label is all it has.
+- New edge-case row for the tooltip whose only content is its control's label, with the type stated - the inferred-type case is the existing row about a bare "Save changes", and the two do not overlap. `references/banned-patterns.md` moved to five in the same step, so `SKILL.md` and the reference file state one number.
+- Carried over from 11-05, which logged this as seen and not taken. No row, no output format and no other rule changed.
+
 ## [1.11.0] - 2026-11-05
 
 - Step 3c enumerated the 2b rules whose fix adds a fact rather than cutting one, and the destructive confirmation was not among the three it named, although step 2c names it as one of the two rules that turn on a product fact. The list is now four.
