@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.13.0] - 2026-11-23
+
+- README FAQ answers "How do I write an empty state?" with the Step 2 rule: what belongs in the space, then the one action that fills it, and slots instead of guesses when only the bare string arrives. No rule or output changed.
+
 ## [1.12.0] - 2026-11-10
 
 - Step 3c filed the tooltip that restates its own label under the rules "fixed by cutting", alongside the toast in the wrong tense, and said both need nothing from the user and ship finished. That is false for the tooltip, and the repo's own check-2 row is the counter-example: `"Save changes"` as the tooltip on a Save changes button passes all 14 rows, and the only fact it carries is the label.

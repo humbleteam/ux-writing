@@ -210,6 +210,9 @@ State what happened, then how to fix it. "The project didn't delete because it s
 **Should button labels be Title Case?**
 No - sentence case. "Save changes", not "Save Changes". Title Case reads as a menu item or a headline, not an action. Sentence case is Material Design's default; Apple's Human Interface Guidelines leave the choice between title-style and sentence-style to each app, favoring title-style for navigation titles.
 
+**How do I write an empty state?**
+Name what belongs in the space, then give the one action that fills it: "No invoices yet. Create your first invoice." plus one button. A bare "Nothing here yet." fails because it carries neither fact. If you hand over only that string, the skill cannot know what the space is for, so it returns a slot for each missing fact and asks for them rather than guessing.
+
 **What is UX writing?**
 The words in a product's interface - buttons, errors, empty states, tooltips, confirmations - chosen deliberately, not left as engineering placeholders. This skill works at the sentence level: what makes one label or error clear, and what makes copy read as generated instead of written for its screen.
 
