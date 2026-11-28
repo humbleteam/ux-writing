@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.14.0] - 2026-11-28
+
+- SKILL.md edge case for a stated character limit: cut words before facts, ship the line that fits and name any lost fact on `Needs:`, no decoded abbreviations.
+
 ## [1.13.0] - 2026-11-23
 
 - README FAQ answers "How do I write an empty state?" with the Step 2 rule: what belongs in the space, then the one action that fills it, and slots instead of guesses when only the bare string arrives. No rule or output changed.
