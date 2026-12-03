@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.15.0] - 2026-12-03
+
+- README worked example for a stated character limit: a declined-card error as a 30-character push title keeps what happened ("Payment failed: card expired.", 29 characters, measured), and the fix it lost goes on the `Needs:` line with the question of moving it to the notification body. No rule or output changed.
+
 ## [1.14.0] - 2026-11-28
 
 - SKILL.md edge case for a stated character limit: cut words before facts, ship the line that fits and name any lost fact on `Needs:`, no decoded abbreviations.

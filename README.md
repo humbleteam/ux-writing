@@ -176,6 +176,31 @@ element this is. Shipping the button verdict would call the copy fine when it
 may be the tooltip case this skill already names as a failure, and shipping the
 tooltip verdict would rewrite a button label that was correct.
 
+A request can also set a length. Example write-mode output for a request that
+stated the element, the cause and the limit: the error for a declined card
+payment, shown as a push notification title of at most 30 characters, because
+the card on file expired.
+
+```
+## Card payment failed
+
+**Error:** Payment failed: card expired.
+
+**Needs:** Error - the fix, "Update your card", did not fit in 30 characters;
+can it go in the notification body?
+```
+
+The full line the error rule asks for, "Your payment didn't go through because your
+card has expired. Update your card to try again.", is 92 characters. Cutting
+words before facts gets it to "Payment failed: card expired. Update your card.",
+47 characters with all three facts still in it, and nothing else comes out
+without taking a fact with it. So the title keeps what happened, which the rule
+puts first, at 29 characters, and the fix it lost goes on the `Needs:` line with
+the one question that can bring it back. An abbreviation such as "Pmt failed:
+card exp." is not a way to keep it: the reader has to decode it, and the
+character-limit edge case in `SKILL.md` forbids that. Every count above was
+measured on the string, not estimated.
+
 ## How it works
 
 - **Mode detection first.** A component or flow with no existing copy triggers write mode; a string of copy, or a request to fix copy that "sounds AI", triggers strip mode.
