@@ -51,12 +51,13 @@ The gap is not a narrow one, and it falls on the strings this skill is handed mo
 |---|---|---|
 | "Nothing here yet." (empty state) | none | Names what belongs in the space, then the one action that fills it |
 | "Submit" (button) | none | Starts with a verb and names the outcome |
+| "Learn more" (link) | none | Starts with a verb and names the outcome - where the link leads |
 | "Save changes" as the tooltip on a Save changes button | none | States what the control does, never a restatement of its own label |
 | "Your project will be deleted." (toast after the delete ran) | none | States the result, past tense |
 
 Each of them passes all 14 rows. Read against this table alone they come back clean, and "Nothing here yet." is the one that shows what that costs: step 2b names that exact wording as the empty-state failure, so a table-only check reports the skill's own banned line as copy that reads fine.
 
-None of these four gets a row here, and the reason is what a row means. A row names something the rewrite took out, which is what the `Removed:` line reports. These fixes put something in. A rule failure is reported on its own `Rule:` line instead, so the two stay legible: `Removed: promotional adjective` and `Rule: an empty state names what belongs in the space and the action that fills it` are different kinds of statement about the same rewrite.
+None of these five gets a row here, and the reason is what a row means. A row names something the rewrite took out, which is what the `Removed:` line reports. These fixes put something in. A rule failure is reported on its own `Rule:` line instead, so the two stay legible: `Removed: promotional adjective` and `Rule: an empty state names what belongs in the space and the action that fills it` are different kinds of statement about the same rewrite.
 
 Five of the 2b rules are satisfied by adding a fact the input may not carry - the empty state's two, the button's outcome, the error's cause, the destructive confirmation's count and reversibility, and the tooltip's what-the-control-does - so check 2 can produce a slot and a `Needs:` question on copy where no row here applied at all (`SKILL.md` step 3c). The tooltip is the one with no cutting branch to fall back on: the label is the only fact its failing form carries, and the rule forbids repeating it.
 
