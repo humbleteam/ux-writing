@@ -235,6 +235,9 @@ State what happened, then how to fix it. "The project didn't delete because it s
 **Should button labels be Title Case?**
 No - sentence case. "Save changes", not "Save Changes". Title Case reads as a menu item or a headline, not an action. Sentence case is Material Design's default; Apple's Human Interface Guidelines leave the choice between title-style and sentence-style to each app, favoring title-style for navigation titles.
 
+**Is "Learn more" good link text?**
+Not on its own. It starts with a verb, so it looks like it passes the button and link rule, but it names no outcome: nothing in it says what the link opens. A screen reader's list of links shows each link without the text around it, so three "Learn more" links on one page read as three identical entries there. WCAG 2.2 asks for link purpose from the text plus its context at level A (success criterion 2.4.4) and from the text alone at AAA (2.4.9). Name where the link goes instead: "Read the refund policy", "Compare pricing plans". Handed the bare string, the skill cannot know the destination, so it returns `<Verb> <what the link opens>` and asks for it on the `Needs:` line rather than guessing.
+
 **How do I write an empty state?**
 Name what belongs in the space, then give the one action that fills it: "No invoices yet. Create your first invoice." plus one button. A bare "Nothing here yet." fails because it carries neither fact. If you hand over only that string, the skill cannot know what the space is for, so it returns a slot for each missing fact and asks for them rather than guessing.
 

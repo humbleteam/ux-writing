@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.17.0] - 2026-12-13
+
+- README FAQ answers "Is 'Learn more' good link text?": it starts with a verb and names no outcome, so it fails the button/link rule while passing all 14 table rows; a screen reader's links list reads three of them as identical (WCAG 2.2 SC 2.4.4 at A, SC 2.4.9 at AAA); the fix names where the link goes, and a bare string gets the `<Verb> <what the link opens>` slot with its `Needs:` question. README form of the 1.16.0 check-2 row. No rule or output changed.
+
 ## [1.16.0] - 2026-12-08
 
 - The check-2 table in `SKILL.md` step 3b and its copy in `references/banned-patterns.md` gain a fifth row: a bare "Learn more" link passes all 14 rows and fails the button/link rule, because it starts with a verb and names no outcome. 2b already named "Learn more" beside "Submit" as a banned bare label, and neither table showed it. A note under the step 3b table says why it is easy to clear by mistake, what a screen reader's links list does with three of them (WCAG 2.2 SC 2.4.4 at level A, SC 2.4.9 at AAA), and that its fix is a slot, `<Verb> <what the link opens>`, with a `Needs:` question. 3c's list of check-2 fixes that need a fact names it next to "Submit". No rule changed: the link shares the button row, so the count of five fact-adding rules stays five.
