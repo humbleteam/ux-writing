@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.18.0] - 2026-12-18
+
+- SKILL.md edge case for a count the product fills in at runtime: one line per plural form the language needs, labeled by the count (in English `1 file uploaded.` and `{n} files uploaded.`), never `file(s)` and never "1 files". The runtime value uses the product's own placeholder syntax when the request shows one, otherwise `{n}`; curly braces mark a variable, not a slot, so it gets no `Needs:` question. A zero count is usually a different element (an empty state, a disabled control) and is written to that rule. In strip mode `item(s)` or a count that disagrees with its noun ships the per-form rewrite with a `Note:` line, since neither check covers it. Non-English forms come from the language (Russian four, Arabic six), linked to the Unicode CLDR plural rules.
+
 ## [1.17.0] - 2026-12-13
 
 - README FAQ answers "Is 'Learn more' good link text?": it starts with a verb and names no outcome, so it fails the button/link rule while passing all 14 table rows; a screen reader's links list reads three of them as identical (WCAG 2.2 SC 2.4.4 at A, SC 2.4.9 at AAA); the fix names where the link goes, and a bare string gets the `<Verb> <what the link opens>` slot with its `Needs:` question. README form of the 1.16.0 check-2 row. No rule or output changed.
